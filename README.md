@@ -39,7 +39,7 @@
 <h1 align="center">skills</h1>
 
 <p align="center">
-  A hand-curated collection of 90 agent skills for systems engineering, research, and agent workflows.
+  A hand-curated collection of 91 agent skills for systems engineering, research, and agent workflows.
 </p>
 
 ---
@@ -50,7 +50,7 @@ A personal skill library by [Janarthanan S](https://www.linkedin.com/in/blacklov
 
 ## Install
 
-This repo is both a skill collection and a plugin package. The 90 skills live in `skills/`; plugin manifests only wrap them for agent tools that install plugins as one unit.
+This repo is both a skill collection and a plugin package. The 91 skills live in `skills/`; plugin manifests only wrap them for agent tools that install plugins as one unit.
 
 **Claude Code (plugin):**
 
@@ -108,6 +108,7 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 | [`principle-test-behavior-not-implementation`](skills/principle-test-behavior-not-implementation/SKILL.md) | Assert observable behavior, not internals | `/principle-test-behavior-not-implementation` (manual) | 1.0.0 |
 | [`reflect`](skills/reflect/SKILL.md) | Mine finished work for durable skill improvements | `/reflect` (manual) | 1.0.0 |
 | [`release-packaging`](skills/release-packaging/SKILL.md) | Version, changelog, publish, verify fresh install | Auto-trigger | 1.0.0 |
+| [`delivery`](skills/delivery/SKILL.md) | Deliver as bundle, patch, or full zip — right format for what user has | Auto-trigger | 1.0.0 |
 | [`research-build-log`](skills/research-build-log/SKILL.md) | Honest public build log: claim, evidence, what is not yet | Auto-trigger | 1.0.0 |
 | [`reverse-engineering`](skills/reverse-engineering/SKILL.md) | Identify, map, and verify binary/protocol behavior | Auto-trigger | 1.0.0 |
 | [`security-threat-model`](skills/security-threat-model/SKILL.md) | Assets, boundaries, attackers, abuse cases, mitigations | Auto-trigger | 1.0.0 |
@@ -217,6 +218,8 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 
 ## Recently added
 
+- **91 skills (v2.4.0)**: `delivery` — patch + bundle combined into one skill.
+- **91 skills (v2.2.0)**: added `deliver-as-patch`.
 - **90 skills (v2.1.0)**: restored the 24 product/design/lifestyle skills removed in v2.0.0.
 
 - **66 skills (v2.0.0)**: removed 24 generic product/design/lifestyle skills. Only really useful engineering, systems, verification, principles, and research skills stay.

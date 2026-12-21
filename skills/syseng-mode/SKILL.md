@@ -16,7 +16,7 @@ metadata:
 - Design code shape: `architect`. Design services/APIs/data: `system-design`. State machines: `statechart`. CLI design: `cli-for-agents`. TypeScript: `typescript-best-practices`.
 - Build/fix: `debug`, `correct`, `tdd`, `testing-strategy`, `blast-radius` before risky change, `tech-debt`, `code-review` after. Speed: `benchmark-checklist`. CI red: `fix-ci`. Repo agent-ready: `check-agent-compatibility`. Clean prose: `unslop`, `no-prose`.
 - Verify: `create-verification-skill`, `maintain-verification-skill`, `create-formal-verification-skill`, `maintain-formal-verification-skill`, `show-me-your-work`.
-- Systems: `security-threat-model`, `fuzzing`, `observability`, `release-packaging`, `database-migrations`, `linux-service-ops`, `reverse-engineering`, `deploy-checklist`, `incident-response`.
+- Systems: `security-threat-model`, `fuzzing`, `observability`, `release-packaging`, `delivery`, `database-migrations`, `linux-service-ops`, `reverse-engineering`, `deploy-checklist`, `incident-response`.
 - Docs/research: `research-synthesis`, `research-build-log`, `documentation`, `technical-writing`.
 - Other: `in-your-own-words`, `create-plugin-scaffold`, `review-plugin-submission`.
 

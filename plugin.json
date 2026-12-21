@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "syseng",
-  "version": "2.1.0",
-  "description": "90 agent skills for systems engineering, research, and agent workflows: systems design, verification, CLI design, code review, and engineering principles.",
+  "version": "2.4.0",
+  "description": "91 agent skills for systems engineering, research, and agent workflows: systems design, verification, CLI design, code review, and engineering principles.",
   "author": {
     "name": "Janarthanan S"
   },

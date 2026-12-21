@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.4.0
+
+- 91 skills. delivery: patch and bundle combined into one skill (bundle, patch, full zip, format-patch).
+
+## 2.3.0
+
+- 92 skills. Added deliver-as-bundle: whole branch + full commit history as one .bundle file for offline clone, no GitHub download needed.
+
+## 2.2.0
+
+- 91 skills. Added deliver-as-patch: deliver code as a patch against a named GitHub branch, or a full branch zip when the user has no local repo; unlock root-owned files before rotate.
+
 ## 2.1.0
 
 - 90 skills. Restored the 24 product/design/lifestyle skills removed in 2.0.0: accessibility-review, banner-design, bro, competitive-brief, cook-mode, create-learning-path, design-critique, design-handoff, design-system, docs-canvas, html-to-fillable-pdf, metrics-review, product-brainstorming, reframe, roadmap-update, run-learning-retrospective, sprint-planning, stakeholder-update, standup, teach, translator, user-research, ux-copy, write-spec. Skill contents unchanged from the 72-skill collection. Homepage/repository URLs fixed to coffeeinit/skills.

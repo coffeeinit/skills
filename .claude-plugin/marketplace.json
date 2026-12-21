@@ -10,8 +10,8 @@
     {
       "name": "syseng",
       "source": "./",
-      "description": "90 agent skills for systems engineering, research, and agent workflows: systems design, verification, CLI design, code review, and engineering principles.",
-      "version": "2.1.0",
+      "description": "91 agent skills for systems engineering, research, and agent workflows: systems design, verification, CLI design, code review, and engineering principles.",
+      "version": "2.4.0",
       "author": {
         "name": "Janarthanan S"
       },
