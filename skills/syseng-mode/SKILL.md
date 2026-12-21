@@ -20,6 +20,10 @@ metadata:
 - Docs/research: `research-synthesis`, `research-build-log`, `documentation`, `technical-writing`.
 - Other: `in-your-own-words`, `create-plugin-scaffold`, `review-plugin-submission`.
 
+- Design/UX: `accessibility-review`, `design-critique`, `design-handoff`, `design-system`, `ux-copy`, `banner-design`, `docs-canvas`.
+- Product: `product-brainstorming`, `competitive-brief`, `metrics-review`, `roadmap-update`, `sprint-planning`, `stakeholder-update`, `user-research`, `write-spec`, `standup`.
+- Prompting/learning: `bro`, `reframe`, `cook-mode`, `translator`, `teach`, `create-learning-path`, `run-learning-retrospective`, `html-to-fillable-pdf`.
+
 ## Principles, load on trigger only
 
 `principle-boundary-discipline` `principle-experience-first` `principle-explain-the-number` `principle-foundational-thinking` `principle-laziness-protocol` `principle-make-operations-idempotent` `principle-model-the-domain` `principle-prove-it-works` `principle-redesign-from-first-principles` `principle-separate-before-serializing-shared-state` `principle-subtract-before-you-add` `principle-type-system-discipline` `principle-fix-root-causes` `principle-migrate-callers-then-delete-legacy-apis` `principle-sequence-verifiable-units` `principle-test-behavior-not-implementation`

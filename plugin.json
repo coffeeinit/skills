@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "syseng",
-  "version": "2.0.0",
-  "description": "66 agent skills for systems engineering, research, and agent workflows: systems design, verification, CLI design, code review, and engineering principles.",
+  "version": "2.1.0",
+  "description": "90 agent skills for systems engineering, research, and agent workflows: systems design, verification, CLI design, code review, and engineering principles.",
   "author": {
     "name": "Janarthanan S"
   },
-  "homepage": "https://github.com/coffeeinit/syseng",
-  "repository": "https://github.com/coffeeinit/syseng",
+  "homepage": "https://github.com/coffeeinit/skills",
+  "repository": "https://github.com/coffeeinit/skills",
   "license": "MIT",
   "keywords": [
     "syseng",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0
+
+- 90 skills. Restored the 24 product/design/lifestyle skills removed in 2.0.0: accessibility-review, banner-design, bro, competitive-brief, cook-mode, create-learning-path, design-critique, design-handoff, design-system, docs-canvas, html-to-fillable-pdf, metrics-review, product-brainstorming, reframe, roadmap-update, run-learning-retrospective, sprint-planning, stakeholder-update, standup, teach, translator, user-research, ux-copy, write-spec. Skill contents unchanged from the 72-skill collection. Homepage/repository URLs fixed to coffeeinit/skills.
+
 ## 2.0.0
 
 - 66 skills. Removed 24 generic product/design/lifestyle skills: accessibility-review, banner-design, bro, competitive-brief, cook-mode, create-learning-path, design-critique, design-handoff, design-system, docs-canvas, html-to-fillable-pdf, metrics-review, product-brainstorming, reframe, roadmap-update, run-learning-retrospective, sprint-planning, stakeholder-update, standup, teach, translator, user-research, ux-copy, write-spec.

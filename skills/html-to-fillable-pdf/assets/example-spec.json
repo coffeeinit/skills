@@ -1,0 +1,11 @@
+{"title":"Test Form","subtitle":"Sample","footer":"Footer text",
+ "sections":[
+  {"title":"1. Details","fields":[
+    {"name":"name","label":"Full name","type":"text","width":"half"},
+    {"name":"company","label":"Company","type":"text","width":"half"},
+    {"name":"notes","label":"Notes","type":"multiline","height":60}]},
+  {"title":"2. Choice","fields":[
+    {"name":"type","type":"checkbox_group","options":["Repair","Installation","Other"]},
+    {"name":"priority","label":"Priority","type":"select","options":["Low","High"],"width":"half"},
+    {"name":"due","label":"Due (DD/MM/YYYY)","type":"text","width":"half"}]}
+ ]}

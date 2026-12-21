@@ -39,7 +39,7 @@
 <h1 align="center">skills</h1>
 
 <p align="center">
-  A hand-curated collection of 66 agent skills for systems engineering, research, and agent workflows.
+  A hand-curated collection of 90 agent skills for systems engineering, research, and agent workflows.
 </p>
 
 ---
@@ -50,7 +50,7 @@ A personal skill library by [Janarthanan S](https://www.linkedin.com/in/blacklov
 
 ## Install
 
-This repo is both a skill collection and a plugin package. The 66 skills live in `skills/`; plugin manifests only wrap them for agent tools that install plugins as one unit.
+This repo is both a skill collection and a plugin package. The 90 skills live in `skills/`; plugin manifests only wrap them for agent tools that install plugins as one unit.
 
 **Claude Code (plugin):**
 
@@ -111,24 +111,40 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 | [`research-build-log`](skills/research-build-log/SKILL.md) | Honest public build log: claim, evidence, what is not yet | Auto-trigger | 1.0.0 |
 | [`reverse-engineering`](skills/reverse-engineering/SKILL.md) | Identify, map, and verify binary/protocol behavior | Auto-trigger | 1.0.0 |
 | [`security-threat-model`](skills/security-threat-model/SKILL.md) | Assets, boundaries, attackers, abuse cases, mitigations | Auto-trigger | 1.0.0 |
-| [`skills-mode`](skills/skills-mode/SKILL.md) | Router: picks the smallest set of skills skills for a task | `/skills-mode` (manual) | 1.0.0 |
+| [`syseng-mode`](skills/syseng-mode/SKILL.md) | Router: picks the smallest set of syseng skills for a task | `/syseng-mode` (manual) | 1.0.0 |
 | [`system-design`](skills/system-design/SKILL.md) | Design or evaluate a system, API or data model, and record decisions as ADRs (merged with the old `architecture` skill). | `/system-design <system, decision, or proposal>` or auto | 1.0.0 |
 | [`tech-debt`](skills/tech-debt/SKILL.md) | Identify, categorize and prioritize technical debt. | `/tech-debt` or auto | 1.0.0 |
 | [`testing-strategy`](skills/testing-strategy/SKILL.md) | Design test strategies and test plans across the testing pyramid. | `/testing-strategy` or auto | 1.0.0 |
 | [`cli-for-agents`](skills/cli-for-agents/SKILL.md) | Design or review CLIs agents can run reliably: flags, layered `--help` with examples, pipelines, dry-run, idempotency. | `/cli-for-agents` or auto | 1.0.0 |
 | [`tdd`](skills/tdd/SKILL.md) | Failing test first, then the fix, when there is a cheap local test target. | `/tdd` (manual) | 1.0.0 |
 | [`typescript-best-practices`](skills/typescript-best-practices/SKILL.md) | TypeScript patterns for `.ts` / `.tsx` work, with a patterns reference. | `/typescript-best-practices` (manual) | 1.0.0 |
+| [`standup`](skills/standup/SKILL.md) | Turn recent commits, PRs and tickets into a yesterday/today/blockers update. | `/standup [yesterday \| today \| blockers]` | 1.0.0 |
 
 ### Design & UX
 
 | Skill | Description | Usage | Version |
 |---|---|---|---|
+| [`accessibility-review`](skills/accessibility-review/SKILL.md) | WCAG 2.1 AA audit: contrast, keyboard, touch targets, screen readers. | `/accessibility-review <Figma URL, URL, or description>` | 1.0.0 |
+| [`design-critique`](skills/design-critique/SKILL.md) | Structured feedback on usability, hierarchy and consistency. | `/design-critique <Figma URL, screenshot, or description>` | 1.0.0 |
+| [`design-handoff`](skills/design-handoff/SKILL.md) | Developer handoff spec: tokens, props, states, breakpoints, edge cases. | `/design-handoff <Figma URL or design description>` | 1.0.0 |
+| [`design-system`](skills/design-system/SKILL.md) | Audit, document or extend a design system. | `/design-system [audit \| document \| extend] <component or system>` | 1.0.0 |
+| [`ux-copy`](skills/ux-copy/SKILL.md) | Write or review microcopy, error messages, empty states and CTAs. | `/ux-copy <context or copy to review>` | 1.0.0 |
+| [`banner-design`](skills/banner-design/SKILL.md) | Clean banner SVGs for READMEs, social images and Open Graph, light and dark. | `/banner-design` or auto | 1.0.0 |
+| [`docs-canvas`](skills/docs-canvas/SKILL.md) | Render documentation as a navigable Cursor Canvas. | `/docs-canvas` or auto | 1.0.0 |
 
 ### Product & Research
 
 | Skill | Description | Usage | Version |
 |---|---|---|---|
 | [`research-synthesis`](skills/research-synthesis/SKILL.md) | Distill interviews, surveys and tickets into ranked findings and recommendations (merged with the old `synthesize-research`). | `/research-synthesis <research data, transcripts, or survey results>` | 1.0.0 |
+| [`competitive-brief`](skills/competitive-brief/SKILL.md) | Competitive analysis brief or battle card for competitors or a feature area. | `/competitive-brief <competitor or feature area>` | 1.0.0 |
+| [`metrics-review`](skills/metrics-review/SKILL.md) | Analyze product metrics, trends and spikes into a scorecard with actions. | `/metrics-review <time period or metric focus>` | 1.0.0 |
+| [`product-brainstorming`](skills/product-brainstorming/SKILL.md) | Opinionated thinking partner for product ideas and problem spaces. | `/product-brainstorming` or auto | 1.0.0 |
+| [`roadmap-update`](skills/roadmap-update/SKILL.md) | Create, update or reprioritize a roadmap (Now/Next/Later). | `/roadmap-update <update description>` | 1.0.0 |
+| [`sprint-planning`](skills/sprint-planning/SKILL.md) | Scope a sprint, estimate capacity, set goals, plan carryover. | `/sprint-planning [sprint name or date range]` | 1.0.0 |
+| [`stakeholder-update`](skills/stakeholder-update/SKILL.md) | Status update tailored to audience and cadence. | `/stakeholder-update <update type and audience>` | 1.0.0 |
+| [`user-research`](skills/user-research/SKILL.md) | Plan studies, interview guides, usability tests and surveys. | `/user-research` or auto | 1.0.0 |
+| [`write-spec`](skills/write-spec/SKILL.md) | Write a feature spec or PRD from a problem statement. | `/write-spec <feature or problem statement>` | 1.0.0 |
 
 ### Agent Workflow
 
@@ -177,12 +193,19 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 | [`in-your-own-words`](skills/in-your-own-words/SKILL.md) | Restate the user's goals and problem in Claude's own words. | `/in-your-own-words` (manual) | 1.0.0 |
 | [`sharpen`](skills/sharpen/SKILL.md) | Make a task deeper, not bigger, then rewrite the prompt. | `/sharpen` (manual) | 1.0.0 |
 | [`unslop`](skills/unslop/SKILL.md) | Cut AI tells from any writing. | `/unslop` (manual) | 1.0.0 |
+| [`bro`](skills/bro/SKILL.md) | Restate the last message in plain, jargon-free language. | `/bro` (manual) | 1.0.0 |
+| [`reframe`](skills/reframe/SKILL.md) | Teach the expert vocabulary for what you are building. | `/reframe` (manual) | 1.0.0 |
+| [`cook-mode`](skills/cook-mode/SKILL.md) | Fast build loop: smallest version first, expand zone by zone, revert freely. | `/cook-mode` or auto | 1.0.0 |
+| [`translator`](skills/translator/SKILL.md) | Decode vague "slop prompts" into crisp domain-expert prompts. | `/translator` or auto | 1.0.0 |
 
 ### Learning & Writing
 
 | Skill | Description | Usage | Version |
 |---|---|---|---|
 | [`technical-writing`](skills/technical-writing/SKILL.md) | Diátaxis, Google style and STE rules for docs, RFCs and commit messages. | `/technical-writing` (manual) | 1.0.0 |
+| [`teach`](skills/teach/SKILL.md) | Plain explanation of what something is, how it works and why. | `/teach` (manual) | 1.0.0 |
+| [`create-learning-path`](skills/create-learning-path/SKILL.md) | Personalized learning roadmap with milestones and checkpoints. | `/create-learning-path` or auto | 1.0.0 |
+| [`run-learning-retrospective`](skills/run-learning-retrospective/SKILL.md) | Review learning progress, blockers and plan adjustments. | `/run-learning-retrospective` or auto | 1.0.0 |
 
 ### Plugins & Tooling
 
@@ -190,14 +213,17 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 |---|---|---|---|
 | [`create-plugin-scaffold`](skills/create-plugin-scaffold/SKILL.md) | Scaffold a Cursor plugin with manifest and marketplace wiring. | `/create-plugin-scaffold` or auto | 1.0.0 |
 | [`review-plugin-submission`](skills/review-plugin-submission/SKILL.md) | Audit a Cursor plugin for marketplace readiness. | `/review-plugin-submission` or auto | 1.0.0 |
+| [`html-to-fillable-pdf`](skills/html-to-fillable-pdf/SKILL.md) | Build fillable AcroForm PDFs from a short JSON spec. | `/html-to-fillable-pdf` or auto | 1.0.0 |
 
 ## Recently added
+
+- **90 skills (v2.1.0)**: restored the 24 product/design/lifestyle skills removed in v2.0.0.
 
 - **66 skills (v2.0.0)**: removed 24 generic product/design/lifestyle skills. Only really useful engineering, systems, verification, principles, and research skills stay.
 
 - **66 skills**: added `research-build-log`. Generic `react-nextjs`, `embedded-iot`, and `sovereign-infra` were removed; only really useful skills stay.
 
-- **66 skills**: added `skills-mode` router over all skills, `create-skill`, 4 principles (fix-root-causes, migrate-callers, sequence-verifiable-units, test-behavior), `no-prose`, `reflect`, `fix-ci`, `check-agent-compatibility`, and 7 systems skills: `security-threat-model`, `fuzzing`, `observability`, `release-packaging`, `database-migrations`, `linux-service-ops`, `reverse-engineering`. Stale `poteto-mode` references now point to `skills-mode`.
+- **66 skills**: added `syseng-mode` router over all skills, `create-skill`, 4 principles (fix-root-causes, migrate-callers, sequence-verifiable-units, test-behavior), `no-prose`, `reflect`, `fix-ci`, `check-agent-compatibility`, and 7 systems skills: `security-threat-model`, `fuzzing`, `observability`, `release-packaging`, `database-migrations`, `linux-service-ops`, `reverse-engineering`. Stale `poteto-mode` references now point to `syseng-mode`.
 
 - **From pstack:** `arena` (the missing dependency of `interrogate`, `architect`, `figure-it-out` and `blast-radius`), `correct`, `tdd`, `typescript-best-practices`, `maintain-verification-skill`, `maintain-formal-verification-skill`, and five principles: `principle-make-operations-idempotent`, `principle-boundary-discipline`, `principle-separate-before-serializing-shared-state`, `principle-type-system-discipline`, `principle-explain-the-number`.
 - **From cli-for-agent:** `cli-for-agents`, for CLIs that agents and scripts can run reliably. Note `arena` lives in pstack, not in cli-for-agent.
