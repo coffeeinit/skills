@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <a href="https://github.com/coffeeinit/syseng/actions">
     <picture>
@@ -254,3 +255,7 @@ CI runs the same check on every push and pull request.
 ## License
 
 MIT. See [LICENSE](LICENSE). Skills adapted from pstack, cli-for-agent, Anthropic's [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins), and other open-source collections keep their original copyright and license notices, credited in the LICENSE file.
+=======
+# skills
+SKILL Collection and Creation - As System Engineer
+>>>>>>> 13f295f1419b83a19f8fb31079bdf3cd1950a120
