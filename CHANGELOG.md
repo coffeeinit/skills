@@ -1,0 +1,17 @@
+# Changelog
+
+## 2.0.0
+
+- 66 skills. Removed 24 generic product/design/lifestyle skills: accessibility-review, banner-design, bro, competitive-brief, cook-mode, create-learning-path, design-critique, design-handoff, design-system, docs-canvas, html-to-fillable-pdf, metrics-review, product-brainstorming, reframe, roadmap-update, run-learning-retrospective, sprint-planning, stakeholder-update, standup, teach, translator, user-research, ux-copy, write-spec.
+
+## 1.2.0
+
+- 90 skills: added research-build-log. Removed generic react-nextjs, embedded-iot, sovereign-infra.
+
+## 1.1.0
+
+- 89 skills: added syseng-mode router, create-skill, 4 principles, no-prose, reflect, fix-ci, check-agent-compatibility, and 7 lean systems skills (security-threat-model, fuzzing, observability, release-packaging, database-migrations, linux-service-ops, reverse-engineering).
+
+## 1.0.0
+
+- Packaged the 72-skill collection as a plugin for Cursor and Claude Code. Skill content unchanged; only plugin manifests and marketplace files were added.
