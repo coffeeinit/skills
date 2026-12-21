@@ -1,42 +1,42 @@
 <p align="center">
-  <a href="https://github.com/coffeeinit/skillsg/actions">
+  <a href="https://github.com/coffeeinit/skills/actions">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/ci/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/ci/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=light">
-      <img alt="CI status" src="https://shieldcn.dev/github/ci/coffeeinit/skillsg.svg?variant=secondary&size=sm">
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/ci/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/ci/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=light">
+      <img alt="CI status" src="https://shieldcn.dev/github/ci/coffeeinit/skills.svg?variant=secondary&size=sm">
     </picture>
   </a>
-  <a href="https://github.com/coffeeinit/skillsg/releases">
+  <a href="https://github.com/coffeeinit/skills/releases">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/release/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=light">
-      <img alt="Latest release" src="https://shieldcn.dev/github/release/coffeeinit/skillsg.svg?variant=secondary&size=sm">
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/release/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/release/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=light">
+      <img alt="Latest release" src="https://shieldcn.dev/github/release/coffeeinit/skills.svg?variant=secondary&size=sm">
     </picture>
   </a>
-  <a href="https://github.com/coffeeinit/skillsg">
+  <a href="https://github.com/coffeeinit/skills">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/license/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/license/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=light">
-      <img alt="License" src="https://shieldcn.dev/github/license/coffeeinit/skillsg.svg?variant=secondary&size=sm">
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/license/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/license/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=light">
+      <img alt="License" src="https://shieldcn.dev/github/license/coffeeinit/skills.svg?variant=secondary&size=sm">
     </picture>
   </a>
-  <a href="https://github.com/coffeeinit/skillsg/stargazers">
+  <a href="https://github.com/coffeeinit/skills/stargazers">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/stars/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=light">
-      <img alt="Stars" src="https://shieldcn.dev/github/stars/coffeeinit/skillsg.svg?variant=secondary&size=sm">
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/stars/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=light">
+      <img alt="Stars" src="https://shieldcn.dev/github/stars/coffeeinit/skills.svg?variant=secondary&size=sm">
     </picture>
   </a>
-  <a href="https://github.com/coffeeinit/skillsg/commits">
+  <a href="https://github.com/coffeeinit/skills/commits">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/last-commit/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=dark">
-      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/last-commit/coffeeinit/skillsg.svg?variant=secondary&size=sm&amp;mode=light">
-      <img alt="Last commit" src="https://shieldcn.dev/github/last-commit/coffeeinit/skillsg.svg?variant=secondary&size=sm">
+      <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/last-commit/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/github/last-commit/coffeeinit/skills.svg?variant=secondary&size=sm&amp;mode=light">
+      <img alt="Last commit" src="https://shieldcn.dev/github/last-commit/coffeeinit/skills.svg?variant=secondary&size=sm">
     </picture>
   </a>
 </p>
 
-<h1 align="center">skillsg</h1>
+<h1 align="center">skills</h1>
 
 <p align="center">
   A hand-curated collection of 66 agent skills for systems engineering, research, and agent workflows.
@@ -55,28 +55,28 @@ This repo is both a skill collection and a plugin package. The 66 skills live in
 **Claude Code (plugin):**
 
 ```text
-/plugin marketplace add coffeeinit/skillsg
-/plugin install skillsg@coffeeinit
+/plugin marketplace add coffeeinit/skills
+/plugin install skills@coffeeinit
 ```
 
-Plugin skills are namespaced, for example `/skillsg:code-review`.
+Plugin skills are namespaced, for example `/skills:code-review`.
 
 **Cursor (plugin):** install from the marketplace entry in `.cursor-plugin/marketplace.json`, or add this repo as a plugin source. The Cursor manifest is `.cursor-plugin/plugin.json`.
 
 **Plain skills (no plugin):**
 
 ```bash
-git clone https://github.com/coffeeinit/skillsg.git
+git clone https://github.com/coffeeinit/skills.git
 ```
 
 Copy the skills you want into your agent's skills folder:
 
 ```bash
 # Claude Code (all projects)
-cp -r skillsg/skills/* ~/.claude/skills/
+cp -r skills/skills/* ~/.claude/skills/
 
 # Claude Code (one project)
-cp -r skillsg/skills/code-review .claude/skills/
+cp -r skills/skills/code-review .claude/skills/
 ```
 
 Skills tagged **manual** set `disable-model-invocation: true`: the agent never triggers them on its own, you call them by name (for example `/swarm`).
@@ -111,7 +111,7 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 | [`research-build-log`](skills/research-build-log/SKILL.md) | Honest public build log: claim, evidence, what is not yet | Auto-trigger | 1.0.0 |
 | [`reverse-engineering`](skills/reverse-engineering/SKILL.md) | Identify, map, and verify binary/protocol behavior | Auto-trigger | 1.0.0 |
 | [`security-threat-model`](skills/security-threat-model/SKILL.md) | Assets, boundaries, attackers, abuse cases, mitigations | Auto-trigger | 1.0.0 |
-| [`skillsg-mode`](skills/skillsg-mode/SKILL.md) | Router: picks the smallest set of skillsg skills for a task | `/skillsg-mode` (manual) | 1.0.0 |
+| [`skills-mode`](skills/skills-mode/SKILL.md) | Router: picks the smallest set of skills skills for a task | `/skills-mode` (manual) | 1.0.0 |
 | [`system-design`](skills/system-design/SKILL.md) | Design or evaluate a system, API or data model, and record decisions as ADRs (merged with the old `architecture` skill). | `/system-design <system, decision, or proposal>` or auto | 1.0.0 |
 | [`tech-debt`](skills/tech-debt/SKILL.md) | Identify, categorize and prioritize technical debt. | `/tech-debt` or auto | 1.0.0 |
 | [`testing-strategy`](skills/testing-strategy/SKILL.md) | Design test strategies and test plans across the testing pyramid. | `/testing-strategy` or auto | 1.0.0 |
@@ -197,7 +197,7 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 
 - **66 skills**: added `research-build-log`. Generic `react-nextjs`, `embedded-iot`, and `sovereign-infra` were removed; only really useful skills stay.
 
-- **66 skills**: added `skillsg-mode` router over all skills, `create-skill`, 4 principles (fix-root-causes, migrate-callers, sequence-verifiable-units, test-behavior), `no-prose`, `reflect`, `fix-ci`, `check-agent-compatibility`, and 7 systems skills: `security-threat-model`, `fuzzing`, `observability`, `release-packaging`, `database-migrations`, `linux-service-ops`, `reverse-engineering`. Stale `poteto-mode` references now point to `skillsg-mode`.
+- **66 skills**: added `skills-mode` router over all skills, `create-skill`, 4 principles (fix-root-causes, migrate-callers, sequence-verifiable-units, test-behavior), `no-prose`, `reflect`, `fix-ci`, `check-agent-compatibility`, and 7 systems skills: `security-threat-model`, `fuzzing`, `observability`, `release-packaging`, `database-migrations`, `linux-service-ops`, `reverse-engineering`. Stale `poteto-mode` references now point to `skills-mode`.
 
 - **From pstack:** `arena` (the missing dependency of `interrogate`, `architect`, `figure-it-out` and `blast-radius`), `correct`, `tdd`, `typescript-best-practices`, `maintain-verification-skill`, `maintain-formal-verification-skill`, and five principles: `principle-make-operations-idempotent`, `principle-boundary-discipline`, `principle-separate-before-serializing-shared-state`, `principle-type-system-discipline`, `principle-explain-the-number`.
 - **From cli-for-agent:** `cli-for-agents`, for CLIs that agents and scripts can run reliably. Note `arena` lives in pstack, not in cli-for-agent.
