@@ -2,7 +2,7 @@
 name: scale-with-common-sense
 description: "Zerodha-style boring-stack decisions: smallest system, add infra only on measured evidence, optimise usefulness not screen time. Use before adding services, queues, search, cache, replicas, federation, Kafka, or copying a big-company architecture."
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Scale With Common Sense
@@ -20,6 +20,12 @@ Source ideas: Zerodha.tech Scaling with common sense, User disengagement. Case s
 - Optimise task completion (find, understand, checkout, track, get help), not time-on-site.
 - No fake urgency, noisy pop-ups, manipulative nudges, irrelevant promos. Real dates only for offers.
 - Measure completion + problem resolution, not browsing time.
+
+## Future-ready, Zerodha style
+- **Stable interfaces over future-proofing.** Clean API boundaries create serendipity (Kite Connect); predicting future architecture does not. Clever software, dumb code.
+- **Slow down to speed up.** Freeze new stuff periodically to fix old; fix what might soon break, not what is not broken. Tech debt is reality, budget it, do not fear-refactor everything.
+- **Self-host FOSS, frugal.** Own boring stack before vendor web; cost is architecture. Estimation is hard, say ranges.
+- **Deadline batch: spawn, saturate, teardown.** Time-bound bulk job (1.5M PDFs/25min): small scripts/programs, few large barebones instances, saturate cores, queue stages (generate->sign->store->email), monitor job count, terraform teardown to zero. Ephemeral scale, not permanent cluster. Pipeline stages swap independently.
 
 ## Done check
 - [ ] Bottleneck measured, not guessed
