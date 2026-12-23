@@ -39,7 +39,7 @@
 <h1 align="center">skills</h1>
 
 <p align="center">
-  A hand-curated collection of 91 agent skills for systems engineering, research, and agent workflows.
+  A hand-curated collection of 103 agent skills for systems engineering, research, and agent workflows.
 </p>
 
 ---
@@ -50,16 +50,16 @@ A personal skill library by [Janarthanan S](https://www.linkedin.com/in/blacklov
 
 ## Install
 
-This repo is both a skill collection and a plugin package. The 91 skills live in `skills/`; plugin manifests only wrap them for agent tools that install plugins as one unit.
+This repo is both a skill collection and a plugin package. The 103 skills live in `skills/`; plugin manifests only wrap them for agent tools that install plugins as one unit.
 
 **Claude Code (plugin):**
 
 ```text
 /plugin marketplace add coffeeinit/skills
-/plugin install skills@coffeeinit
+/plugin install syseng@coffeeinit
 ```
 
-Plugin skills are namespaced, for example `/skills:code-review`.
+Plugin skills are namespaced, for example `/syseng:code-review`.
 
 **Cursor (plugin):** install from the marketplace entry in `.cursor-plugin/marketplace.json`, or add this repo as a plugin source. The Cursor manifest is `.cursor-plugin/plugin.json`.
 
@@ -83,7 +83,7 @@ Skills tagged **manual** set `disable-model-invocation: true`: the agent never t
 
 ## Skills
 
-Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.version`.
+Each skill keeps its version in its frontmatter as `metadata.version`. The tables show the version of each skill.
 
 ### Engineering
 
@@ -120,6 +120,28 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 | [`tdd`](skills/tdd/SKILL.md) | Failing test first, then the fix, when there is a cheap local test target. | `/tdd` (manual) | 1.0.0 |
 | [`typescript-best-practices`](skills/typescript-best-practices/SKILL.md) | TypeScript patterns for `.ts` / `.tsx` work, with a patterns reference. | `/typescript-best-practices` (manual) | 1.0.0 |
 | [`standup`](skills/standup/SKILL.md) | Turn recent commits, PRs and tickets into a yesterday/today/blockers update. | `/standup [yesterday \| today \| blockers]` | 1.0.0 |
+| [`code-mode`](skills/code-mode/SKILL.md) | Run all tests and checks from one script. | `/code-mode` or auto | 1.0.0 |
+
+### Systems Design
+
+| Skill | Description | Usage | Version |
+|---|---|---|---|
+| [`allocation-race-common-sense`](skills/allocation-race-common-sense/SKILL.md) | Prevent races when many users claim one resource. | `/allocation-race-common-sense` or auto | 2.1.0 |
+| [`graphql-api-hardening`](skills/graphql-api-hardening/SKILL.md) | Set limits, authorization and safe caching for GraphQL APIs. | `/graphql-api-hardening` or auto | 1.0.0 |
+| [`rules-without-dsl`](skills/rules-without-dsl/SKILL.md) | Write business rules without a new DSL. | `/rules-without-dsl` or auto | 1.0.0 |
+| [`scale-with-common-sense`](skills/scale-with-common-sense/SKILL.md) | Add infrastructure only when measurements show the need. | `/scale-with-common-sense` or auto | 1.1.0 |
+| [`sharded-embedded-store`](skills/sharded-embedded-store/SKILL.md) | Divide an SQLite store into shards, not a distributed database. | `/sharded-embedded-store` or auto | 1.0.0 |
+| [`typed-config-files`](skills/typed-config-files/SKILL.md) | Keep configuration in typed files, not in environment variables. | `/typed-config-files` or auto | 2.0.0 |
+
+### Judgment Methods
+
+| Skill | Description | Usage | Version |
+|---|---|---|---|
+| [`karpathy-ai-engineering`](skills/karpathy-ai-engineering/SKILL.md) | Andrej Karpathy method for AI work. | `/karpathy-ai-engineering` or auto | 5.0.0 |
+| [`linus-review-common-sense`](skills/linus-review-common-sense/SKILL.md) | Linus Torvalds method for code and design review. | `/linus-review-common-sense` or auto | 2.0.0 |
+| [`musk-first-principles`](skills/musk-first-principles/SKILL.md) | Elon Musk method for engineering problems. | `/musk-first-principles` or auto | 2.0.0 |
+| [`paul-graham-startup`](skills/paul-graham-startup/SKILL.md) | Paul Graham method for startup and writing decisions. | `/paul-graham-startup` or auto | 1.0.0 |
+| [`zerodha-product-pattern`](skills/zerodha-product-pattern/SLILLS.md) | Zerodha method for self-hosted products. **Does not load: the file name is `SLILLS.md`, not `SKILL.md`.** | Not available | 1.0.0 |
 
 ### Design & UX
 
@@ -215,9 +237,11 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 | [`create-plugin-scaffold`](skills/create-plugin-scaffold/SKILL.md) | Scaffold a Cursor plugin with manifest and marketplace wiring. | `/create-plugin-scaffold` or auto | 1.0.0 |
 | [`review-plugin-submission`](skills/review-plugin-submission/SKILL.md) | Audit a Cursor plugin for marketplace readiness. | `/review-plugin-submission` or auto | 1.0.0 |
 | [`html-to-fillable-pdf`](skills/html-to-fillable-pdf/SKILL.md) | Build fillable AcroForm PDFs from a short JSON spec. | `/html-to-fillable-pdf` or auto | 1.0.0 |
+| [`readme-header`](skills/readme-header/SKILL.md) | Add a banner and a badge row to a GitHub README. | `/readme-header` or auto | none |
 
 ## Recently added
 
+- **After v2.4.0:** `allocation-race-common-sense`, `code-mode`, `graphql-api-hardening`, `karpathy-ai-engineering`, `linus-review-common-sense`, `musk-first-principles`, `paul-graham-startup`, `readme-header`, `rules-without-dsl`, `scale-with-common-sense`, `sharded-embedded-store`, `typed-config-files`, `zerodha-product-pattern`.
 - **91 skills (v2.4.0)**: `delivery` — patch + bundle combined into one skill.
 - **91 skills (v2.2.0)**: added `deliver-as-patch`.
 - **90 skills (v2.1.0)**: restored the 24 product/design/lifestyle skills removed in v2.0.0.
@@ -240,7 +264,7 @@ Every skill is at version **1.0.0**, stored in its frontmatter as `metadata.vers
 - **Cursor-specific skills.** `docs-canvas`, `create-plugin-scaffold`, `review-plugin-submission`, `create-verification-skill`, `recall`, `swarm`, `show-me-your-work` and `automate-me` refer to Cursor features (Canvas, `.cursor/skills/`, agent transcripts). They are usable elsewhere only with adaptation.
 - **Overlap.** The old duplicates are merged (see Recently added). `architect` (code shape) and `system-design` (systems and ADRs) are different levels, so both stay.
 - **Connectors.** Placeholders like `~~project tracker` are explained in [CONNECTORS.md](CONNECTORS.md).
-- **Bundled files.** `html-to-fillable-pdf` ships `scripts/make_fillable.py` and an example spec. `show-me-your-work` ships `scripts/log.sh` and a TSV template. `product-brainstorming` includes a `brainstorm.md` slash command. `typescript-best-practices` includes `references/patterns.md`. `statechart` bundles its runtime scripts.
+- **Bundled files.** `html-to-fillable-pdf` ships `scripts/make_fillable.py` and an example spec. `show-me-your-work` ships `scripts/log.sh` and a TSV template. `product-brainstorming` includes a `brainstorm.md` slash command. `typescript-best-practices` includes `references/patterns.md`. `statechart` bundles its runtime scripts. `code-mode` includes `scripts/run-all.py`.
 
 ## Repository layout
 
@@ -272,7 +296,7 @@ pip install pyyaml
 python scripts/validate.py
 ```
 
-CI runs the same check on every push and pull request.
+CI runs the same check on every pull request.
 
 ## Adding a skill
 
